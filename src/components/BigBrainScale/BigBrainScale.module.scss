@@ -1,0 +1,60 @@
+.bigBrainContainer {
+  display: flex;
+  align-items: center;
+  margin-left: 20px;
+  width: 150px;
+}
+
+.bigBrainScale {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end; // Balken wächst von unten
+  width: 15px;
+  background: #eee;
+  border: 2px solid #ccc;
+  border-radius: 115px;
+  margin-bottom: 10px;
+  overflow: hidden;
+  height: 100%;
+}
+
+.segment {
+  flex: 1;
+  width: 100%;
+  background: #ccc;
+  position: relative;
+  overflow: hidden;
+}
+
+.progressBar {
+  position: absolute;
+  top: 0;          /* oben starten */
+  left: 0;
+  width: 100%;
+  background: #f44336;
+  height: 0%;       /* wächst nach unten */
+  transition: height 0.5s ease;
+}
+
+.bigBrainImages {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  margin-left: 10px;
+}
+
+.bigBrainImages img {
+  width: 110px;
+  object-fit: contain; /* passt Bild ins Feld, skaliert proportional */
+  height: calc(100% / 11);
+  transition: opacity 0.5s ease;
+}
+
+.visible {
+  opacity: 1;
+}
+
+.hidden {
+  opacity: 0;
+}
