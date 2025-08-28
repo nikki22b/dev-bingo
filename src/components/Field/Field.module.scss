@@ -11,6 +11,7 @@
   // quadratisch machen
   padding: 6px;
   width: 200px;
+  color: #000;
   height: 200px;
 
   &--clicked {
@@ -31,5 +32,6 @@
 
   &__label {
       font-size: 20px;
+      color: #000;
   }
 }
