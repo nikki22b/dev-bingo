@@ -8,13 +8,18 @@ export default function Field({ value, clicked, marked, isBingo, onLeftClick, on
     [styles["field--bingo"]]: isBingo, // Highlight für Bingo-Linie
   });
 
+  const labelClasses = classNames(styles.field__label, {
+    [styles["field__label--clicked"]]: clicked,
+    [styles["field__label--marked"]]: marked,
+  });
+
   return (
     <div
       className={fieldClasses}
       onClick={onLeftClick}
       onContextMenu={onRightClick}
     >
-      <p className={styles.field__label}>
+      <p className={labelClasses}>
         {value}
       </p>
     </div>
